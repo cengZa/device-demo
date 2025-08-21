@@ -1,0 +1,30 @@
+POST http://localhost:8080/events/access?deviceId=1&action=ENTRY_SUCCESS&userId=U1001
+
+###
+
+POST http://localhost:8080/events/access?deviceId=1&action=ENTRY_DENY&userId=U1001
+
+###
+
+# curl "http://localhost:9200/device-access/_search?q=action:ENTRY_SUCCESS"
+GET http://localhost:9200/device-access/_search?q=action:ENTRY_SUCCESS
+
+###
+
+# curl "http://localhost:8080/devices/1"
+GET http://localhost:8080/devices/1
+
+###
+
+# curl -X POST "http://localhost:8080/devices/1/name?name=Gate-A1-NEW"
+POST http://localhost:8080/devices/1/name?name=Gate-A1-NEW
+
+###
+
+# curl "http://localhost:8080/devices/1"
+GET http://localhost:8080/devices/1
+
+###
+
+
+
